@@ -1,0 +1,273 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Pastalar",
+      "description": "Günlük taze pastalarımız",
+      "sort_order": 0,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Sütlü Tatlılar",
+      "description": "Geleneksel Türk sütlü tatlıları",
+      "sort_order": 1,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Kekler",
+      "description": "Ev yapımı taze kekler",
+      "sort_order": 2,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "Kurabiyeler",
+      "description": "Çıtır çıtır kurabiyeler",
+      "sort_order": 3,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "name": "İçecekler",
+      "description": "Sıcak ve soğuk içecekler",
+      "sort_order": 4,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "category_id": 1,
+      "name": "Çikolatalı Pasta",
+      "description": "Belçika çikolatalı, 4 katlı özel yaş pastamız. Çikolata sevenler için vazgeçilmez.",
+      "price": 450,
+      "image_path": "product_1.webp",
+      "sort_order": 0,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "category_id": 1,
+      "name": "Çilekli Pasta",
+      "description": "Taze çilek ve hafif krema ile hazırlanan meyveli pasta.",
+      "price": 420,
+      "image_path": "product_2.webp",
+      "sort_order": 1,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "category_id": 1,
+      "name": "Muzlu Pasta",
+      "description": "Taze muz dilimleri ve vanilya kreması ile.",
+      "price": 400,
+      "image_path": "product_3.webp",
+      "sort_order": 2,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "category_id": 1,
+      "name": "Karamelli Pasta",
+      "description": "Ev yapımı karamel sosu ile tatlı bir şölen.",
+      "price": 480,
+      "image_path": "product_4.webp",
+      "sort_order": 3,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "category_id": 1,
+      "name": "Antep Fıstıklı Pasta",
+      "description": "Gaziantep'in meşhur fıstığı ile hazırlanan özel pasta.",
+      "price": 550,
+      "image_path": "product_5.webp",
+      "sort_order": 4,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "category_id": 2,
+      "name": "Fırın Sütlaç",
+      "description": "Trabzon Hamsiköy usulü fırında sütlaç. Üzeri kızarmış, içi kremamsı.",
+      "price": 120,
+      "image_path": "product_6.webp",
+      "sort_order": 0,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "category_id": 2,
+      "name": "Kazandibi",
+      "description": "Altı karamelize edilmiş geleneksel lezzet.",
+      "price": 110,
+      "image_path": "product_7.webp",
+      "sort_order": 1,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "category_id": 2,
+      "name": "Keşkül",
+      "description": "Badem ezmesi ile zenginleştirilmiş osmanlı tatlısı.",
+      "price": 130,
+      "image_path": "product_8.webp",
+      "sort_order": 2,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "category_id": 2,
+      "name": "Tavuk Göğsü",
+      "description": "Geleneksel tarif ile hazırlanan eşsiz lezzet.",
+      "price": 125,
+      "image_path": "product_9.webp",
+      "sort_order": 3,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "category_id": 3,
+      "name": "Brownie",
+      "description": "Yoğun çikolatalı, cevizli, ıslak kek. Dondurma ile servis edilir.",
+      "price": 95,
+      "image_path": "product_10.webp",
+      "sort_order": 0,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 11,
+      "category_id": 3,
+      "name": "San Sebastian Cheesecake",
+      "description": "İspanya'nın meşhur yanık cheesecake'i. Orijinal tarif.",
+      "price": 140,
+      "image_path": "product_11.webp",
+      "sort_order": 1,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "category_id": 3,
+      "name": "Limonlu Kek",
+      "description": "Ferahlatıcı limon aroması ile hafif ve yumuşak.",
+      "price": 85,
+      "image_path": "product_12.webp",
+      "sort_order": 2,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 13,
+      "category_id": 3,
+      "name": "Havuçlu Tarçınlı Kek",
+      "description": "Ceviz ve cream cheese frosting ile. Amerikan klasiği.",
+      "price": 90,
+      "image_path": "product_13.webp",
+      "sort_order": 3,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 14,
+      "category_id": 4,
+      "name": "Kurabiye Tabağı",
+      "description": "6 çeşit el yapımı kurabiyeden oluşan seçki.",
+      "price": 150,
+      "image_path": "product_14.webp",
+      "sort_order": 0,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 15,
+      "category_id": 4,
+      "name": "Brownie Cookie",
+      "description": "Brownie ve cookie'nin mükemmel birleşimi. Dışı çıtır, içi ıslak.",
+      "price": 45,
+      "image_path": "product_15.webp",
+      "sort_order": 1,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 16,
+      "category_id": 4,
+      "name": "Fındıklı Kurabiye",
+      "description": "Kavrulmuş Giresun fındığı ile hazırlanan geleneksel kurabiye.",
+      "price": 40,
+      "image_path": "product_16.webp",
+      "sort_order": 2,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 17,
+      "category_id": 5,
+      "name": "Türk Kahvesi",
+      "description": "Geleneksel köpüklü Türk kahvesi. Lokum ikramı ile.",
+      "price": 60,
+      "image_path": "product_17.webp",
+      "sort_order": 0,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 18,
+      "category_id": 5,
+      "name": "Latte",
+      "description": "Espresso ve kremamsı süt köpüğü.",
+      "price": 75,
+      "image_path": "product_18.webp",
+      "sort_order": 1,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 19,
+      "category_id": 5,
+      "name": "Sıcak Çikolata",
+      "description": "Gerçek Belçika çikolatasından yapılan yoğun sıcak içecek.",
+      "price": 80,
+      "image_path": "product_19.webp",
+      "sort_order": 2,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    },
+    {
+      "id": 20,
+      "category_id": 5,
+      "name": "Ev Yapımı Limonata",
+      "description": "Taze sıkılmış limon ve nane ile ferahlatıcı içecek.",
+      "price": 55,
+      "image_path": "product_20.webp",
+      "sort_order": 3,
+      "is_active": 1,
+      "created_at": "2026-01-11T12:00:00.000Z"
+    }
+  ],
+  "settings": [
+    { "key": "restaurant_name", "value": "Gümüş Pastanesi" },
+    { "key": "restaurant_description", "value": "1985'ten beri taze lezzetler" },
+    { "key": "currency", "value": "₺" },
+    { "key": "theme_color", "value": "#8B7355" }
+  ],
+  "users": []
+}
